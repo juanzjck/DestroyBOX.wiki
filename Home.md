@@ -6,3 +6,6 @@ This is a instagram video:
 https://www.instagram.com/p/Boifcx0lO_5/?hl=es-la&taken-by=juan_pjck
 
 ![](http://soyjp.com/img/Screenshot_20181005-000302.jpg)
+
+![](http://soyjp.com/img/Screen%20Shot%202018-10-05%20at%2012.17.21%20AM.png)
+![](Screen Shot 2018-10-05 at 12.17.13 AM.png)
